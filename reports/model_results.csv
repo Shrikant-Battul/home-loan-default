@@ -1,3 +1,7 @@
 model,cv_auc,cv_pr_auc,fold_std
 Logistic regression (numeric only),0.7698,0.2512,0.0031
 LightGBM (398 features),0.7909,0.2834,0.0035
+LightGBM reduced (395 features),0.7911,0.2838,0.0035
+Logistic regression (with categoricals),0.7762,0.2595,0.0027
+Decision tree (depth 6),0.7251,0.1979,0.0033
+"Random forest (200 trees, depth 12)",0.7633,0.246,0.0027

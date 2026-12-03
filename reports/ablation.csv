@@ -1,0 +1,10 @@
+setup,n_features,cv_auc,change
+3 external scores only,3,0.7211,
+Application table only,133,0.7625,
++ BUREAU,202,0.7701,0.0076
++ PREV,283,0.7778,0.0077
++ INSTAL,312,0.7841,0.0063
++ POS,340,0.7841,0.0
++ CC,398,0.7848,0.0007
+Full minus ORGANIZATION_TYPE,397,0.7861,0.0013
+Full minus duplicate columns,396,0.7855,0.0007
