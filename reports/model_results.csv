@@ -1,0 +1,3 @@
+model,cv_auc,cv_pr_auc,fold_std
+Logistic regression (numeric only),0.7698,0.2512,0.0031
+LightGBM (398 features),0.7909,0.2834,0.0035
