@@ -5,3 +5,5 @@ LightGBM reduced (395 features),0.7911,0.2838,0.0035
 Logistic regression (with categoricals),0.7762,0.2595,0.0027
 Decision tree (depth 6),0.7251,0.1979,0.0033
 "Random forest (200 trees, depth 12)",0.7633,0.246,0.0027
+XGBoost,0.7917,0.2839,0.0035
+LightGBM tuned (395 features),0.7921,0.285,0.0038
