@@ -1,0 +1,14 @@
+
+Requirements
+ · TXT
+pandas
+numpy>=2.0
+scipy
+matplotlib
+seaborn
+scikit-learn>=1.7
+lightgbm>=4.7
+xgboost>=3.4
+pyarrow
+jupyter
+ 
